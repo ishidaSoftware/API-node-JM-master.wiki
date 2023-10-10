@@ -33,7 +33,7 @@ El archivo `router.js` que se presenta a continuación contiene una serie de rut
 - `/items/2019/year/:year`
 - `/compras/2019/year/:year`
 
-#Ejemplo
+## Ejemplo
 
 Sabiendo que se construye la url de la siguiente manera `ip:puerto/ruta`
 
