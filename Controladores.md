@@ -115,6 +115,7 @@ El controlador de Items se encarga de gestionar las solicitudes relacionadas con
 
 - `getItemsByYear2021(JM2021)`: Esta función obtiene datos de compras correspondientes al año especificado en la base de datos del año 2021.
 
+### Ejemplo
 
 ```javascript
 export const getItems = async (req, res) => {
@@ -168,6 +169,7 @@ El controlador de Ventas se encarga de gestionar las solicitudes relacionadas co
 
 - `getVentasByPrecio2021(JM2021)`: Esta función obtiene datos de ventas correspondientes al año especificado en la base de datos y el Precio (PrecioRealTotal).
 
+### Ejemplo
 ```javascript
 export const getVentasCodItems2021 = async (req, res) => {
     try {
