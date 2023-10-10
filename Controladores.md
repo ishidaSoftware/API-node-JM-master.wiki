@@ -1,4 +1,4 @@
-En esta sección de la documentación, adentraremos en los controladores de nuestra API desarrollada en Node.js con Express. Los controladores son pilares fundamentales de nuestra aplicación, responsables de gestionar las solicitudes entrantes y orquestar las respuestas correspondientes.
+En esta sección de la documentación, nos adentraremos en los controladores de nuestra API desarrollada en Node.js con Express. Los controladores son pilares fundamentales de nuestra aplicación, responsables de gestionar las solicitudes entrantes y orquestar las respuestas correspondientes.
 
 Cada controlador asume la responsabilidad de un conjunto específico de funcionalidades y operaciones dentro de la API. En este caso, nuestra API está diseñada exclusivamente para manejar solicitudes de tipo GET, lo que significa que se enfoca en la obtención de información del servidor.
 
@@ -16,7 +16,7 @@ El controlador de Compras se encarga de gestionar las solicitudes relacionadas c
 
 Dentro de cada uno de los controladores mencionados, utilizamos funciones y métodos específicos para interactuar con la base de datos. A continuación, se muestra un ejemplo de cómo se construye una consulta utilizando estas funciones:
 
-### Ejemplo de Uso en `getComprasByYear2019(JM2019)`
+### Ejemplo
 
 ```javascript
 import { getConnection2019 } from '../database';
